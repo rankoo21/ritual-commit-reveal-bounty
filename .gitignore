@@ -1,0 +1,21 @@
+# Foundry build artifacts
+out/
+cache/
+broadcast/
+
+# Dependencies
+lib/
+scripts/node_modules/
+
+# Secrets — never commit private keys
+.env
+scripts/.env
+**/.env
+
+# Reference clones (not part of the submission)
+skills-ref/
+workshop-ref/
+
+# OS / editor
+.DS_Store
+Thumbs.db
